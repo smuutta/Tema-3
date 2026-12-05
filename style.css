@@ -1,0 +1,74 @@
+body {
+  color: #333333;
+}
+
+.navbar {
+  z-index: 10;
+}
+
+.navbar-brand,
+.footer-brand {
+  color: #315f46;
+}
+
+.navbar-brand:hover {
+  color: #264b37;
+}
+
+.hero {
+  background-color: #fff8eb;
+}
+
+.hero-photo {
+  max-height: 430px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.stat-box,
+.step-box {
+  background-color: #fff8eb;
+}
+
+.pet-photo {
+  height: 240px;
+  object-fit: cover;
+}
+
+.step-number {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background-color: #315f46;
+  font-weight: bold;
+}
+
+.btn-warning {
+  --bs-btn-bg: #f2b84b;
+  --bs-btn-border-color: #f2b84b;
+  --bs-btn-hover-bg: #e2a72f;
+  --bs-btn-hover-border-color: #e2a72f;
+  --bs-btn-active-bg: #d49822;
+  --bs-btn-active-border-color: #d49822;
+}
+
+.btn-outline-warning {
+  --bs-btn-color: #9b6811;
+  --bs-btn-border-color: #e2a72f;
+  --bs-btn-hover-bg: #e2a72f;
+  --bs-btn-hover-border-color: #e2a72f;
+}
+
+footer {
+  background-color: #315f46;
+}
+
+@media (max-width: 575px) {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лапа помощи — приют для животных</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"><i class="fa-solid fa-paw me-2"></i>Лапа помощи</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#about">О приюте</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pets">Наши животные</a></li>
+            <li class="nav-item"><a class="nav-link" href="#adoption">Усыновить</a></li>
+          </ul>
+          <a class="btn btn-warning ms-lg-3" href="#adoption">Помочь питомцу</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero py-5" id="home">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <p class="text-uppercase fw-bold small text-warning-emphasis mb-2">Дом начинается с заботы</p>
+            <h1 class="display-4 fw-bold">У каждого хвостика должен быть свой дом</h1>
+            <p class="lead text-secondary">Знакомьтесь с нашими подопечными и найдите друга, который будет рядом каждый день.</p>
+            <a class="btn btn-warning btn-lg mt-2" href="#pets">Выбрать питомца</a>
+          </div>
+          <div class="col-lg-6">
+            <img class="img-fluid rounded-4 hero-photo" src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Счастливая собака">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="about">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <h2 class="fw-bold">О нашем приюте</h2>
+            <p class="text-secondary mb-0">Мы помогаем животным найти любящую семью. Заботимся о здоровье питомцев, знакомим их с будущими хозяевами и поддерживаем после переезда в новый дом.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="row g-3 text-center">
+              <div class="col-6"><div class="stat-box p-3 rounded-3"><i class="fa-solid fa-house text-warning fs-3"></i><p class="fw-bold mt-2 mb-0">50+ питомцев</p></div></div>
+              <div class="col-6"><div class="stat-box p-3 rounded-3"><i class="fa-solid fa-heart text-warning fs-3"></i><p class="fw-bold mt-2 mb-0">Добрые люди</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="pets">
+      <div class="container">
+        <div class="text-center mb-4">
+          <p class="text-warning-emphasis text-uppercase fw-bold small mb-1">Знакомьтесь</p>
+          <h2 class="fw-bold">Они ждут именно вас</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&amp;fit=crop&amp;w=800&amp;q=85" class="card-img-top pet-photo" alt="Собака Рекс">
+              <div class="card-body">
+                <h3 class="h5 card-title fw-bold">Рекс, 2 года</h3>
+                <p class="card-text text-secondary">Добрый и активный пёс. Любит прогулки и быстро учится новым командам.</p>
+                <a class="btn btn-outline-warning" href="#adoption">Хочу познакомиться</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&amp;fit=crop&amp;w=800&amp;q=85" class="card-img-top pet-photo" alt="Кошка Муся">
+              <div class="card-body">
+                <h3 class="h5 card-title fw-bold">Муся, 1 год</h3>
+                <p class="card-text text-secondary">Спокойная кошка, которая любит уют, внимание и тихие вечера.</p>
+                <a class="btn btn-outline-warning" href="#adoption">Хочу познакомиться</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&amp;fit=crop&amp;w=800&amp;q=85" class="card-img-top pet-photo" alt="Собака Бим">
+              <div class="card-body">
+                <h3 class="h5 card-title fw-bold">Бим, 3 года</h3>
+                <p class="card-text text-secondary">Весёлый дружелюбный пёс. Станет отличным компаньоном для семьи.</p>
+                <a class="btn btn-outline-warning" href="#adoption">Хочу познакомиться</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Как забрать питомца домой</h2>
+        </div>
+        <div class="row g-3 text-center">
+          <div class="col-md-4"><div class="step-box p-4 h-100 rounded-3"><span class="step-number">1</span><h3 class="h5 fw-bold mt-3">Выберите друга</h3><p class="text-secondary mb-0">Посмотрите анкеты наших животных.</p></div></div>
+          <div class="col-md-4"><div class="step-box p-4 h-100 rounded-3"><span class="step-number">2</span><h3 class="h5 fw-bold mt-3">Оставьте заявку</h3><p class="text-secondary mb-0">Расскажите немного о себе и семье.</p></div></div>
+          <div class="col-md-4"><div class="step-box p-4 h-100 rounded-3"><span class="step-number">3</span><h3 class="h5 fw-bold mt-3">Познакомьтесь</h3><p class="text-secondary mb-0">Мы договоримся о встрече в приюте.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="adoption">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-4">
+              <p class="text-warning-emphasis text-uppercase fw-bold small mb-1">Новая дружба начинается здесь</p>
+              <h2 class="fw-bold">Заявка на усыновление</h2>
+              <p class="text-secondary">Заполните форму, и мы свяжемся с вами.</p>
+            </div>
+            <form class="needs-validation bg-white p-4 p-md-5 rounded-4 shadow-sm" id="adoptionForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Ваше имя</label>
+                  <input type="text" class="form-control" id="name" name="name" required minlength="2">
+                  <div class="invalid-feedback">Введите имя (не менее 2 символов).</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Телефон</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" placeholder="+7 900 000-00-00" required pattern="[+0-9() -]{10,}">
+                  <div class="invalid-feedback">Введите номер телефона.</div>
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Электронная почта</label>
+                  <input type="email" class="form-control" id="email" name="email" required>
+                  <div class="invalid-feedback">Введите правильный адрес почты.</div>
+                </div>
+                <div class="col-12">
+                  <label for="pet" class="form-label">Кого хотите усыновить?</label>
+                  <select class="form-select" id="pet" name="pet" required>
+                    <option value="" selected disabled>Выберите питомца</option>
+                    <option>Рекс</option>
+                    <option>Муся</option>
+                    <option>Бим</option>
+                    <option>Хочу выбрать при встрече</option>
+                  </select>
+                  <div class="invalid-feedback">Выберите питомца из списка.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Расскажите о себе</label>
+                  <textarea class="form-control" id="message" name="message" rows="3" placeholder="Например, есть ли у вас опыт ухода за животными?"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="yes" id="agree" required>
+                    <label class="form-check-label" for="agree">Я согласен(на) на обратную связь</label>
+                    <div class="invalid-feedback">Поставьте галочку, чтобы отправить заявку.</div>
+                  </div>
+                </div>
+                <div class="col-12 text-center">
+                  <button class="btn btn-warning btn-lg" type="submit">Отправить заявку</button>
+                </div>
+              </div>
+              <div class="alert alert-success mt-4 mb-0 d-none" id="successMessage" role="status">Спасибо! Ваша заявка заполнена. Мы скоро с вами свяжемся.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-white">
+    <div class="container">
+      <a class="footer-brand fw-bold text-white text-decoration-none" href="#home"><i class="fa-solid fa-paw me-2"></i>Лапа помощи</a>
+      <p class="mb-0 mt-2">Подарите дом тому, кто будет любить вас каждый день.</p>
+      <p class="small mb-0 mt-3">© 2026 Приют для животных</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script>
+    const form = document.getElementById("adoptionForm");
+    const successMessage = document.getElementById("successMessage");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+      event.stopPropagation();
+      form.classList.add("was-validated");
+
+      if (form.checkValidity()) {
+        successMessage.classList.remove("d-none");
+        form.reset();
+        form.classList.remove("was-validated");
+      }
+    });
+  </script>
+</body>
+</html>
